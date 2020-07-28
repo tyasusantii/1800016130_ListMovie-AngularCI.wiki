@@ -68,4 +68,8 @@ BAGIAN BACK END CODEIGNITER
 
 ![image](https://user-images.githubusercontent.com/62322069/88703985-a4696b00-d137-11ea-9857-dff5831a1a27.png)
 
-- Buka File Database.php sesuaikan dengan nama database
+- Buka File database.php sesuaikan dengan nama database
+
+![image](https://user-images.githubusercontent.com/62322069/88704600-83ede080-d138-11ea-96c8-9f3dcb498986.png)
+
+- coding fungsi api.php agar koneksi ke database
