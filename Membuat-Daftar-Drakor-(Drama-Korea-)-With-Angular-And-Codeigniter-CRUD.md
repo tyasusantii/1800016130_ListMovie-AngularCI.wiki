@@ -90,6 +90,10 @@ BAGIAN MELAKUKAN CRUD
 
 - Ketik username sesuai isi coding kalau salah tidak akan masuk
 
-![image](https://user-images.githubusercontent.com/62322069/88705490-ccf26480-d139-11ea-9e51-602b0de38d1b.png)
+![image](https://user-images.githubusercontent.com/62322069/88705708-1a6ed180-d13a-11ea-95d0-94713c91e492.png)
 
 - Maka, tampilan home seperti berikut
+
+![image](https://user-images.githubusercontent.com/62322069/88705831-412d0800-d13a-11ea-9751-65366aa6e193.png)
+
+- Menambahkan Data Tampilan
