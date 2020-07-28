@@ -59,3 +59,9 @@ Langkah - langkah dalam Editing Membuat Daftar menggunakan Angular dan CodeIgnit
 ![image](https://user-images.githubusercontent.com/62322069/88703511-fc53a200-d136-11ea-8c9d-92b58872c102.png)
 
 14. Koding home.compenent.ts
+
+![image](https://user-images.githubusercontent.com/62322069/88703678-358c1200-d137-11ea-8348-daf7ab345f76.png)
+
+BAGIAN BACK END CODEIGNITER
+
+1 Download CodeIgniter pindahke ke htdocs ubah menjadi rest-api 2 Buat Database localhost/phpmyadmin Tampilan Database
