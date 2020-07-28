@@ -97,3 +97,7 @@ BAGIAN MELAKUKAN CRUD
 ![image](https://user-images.githubusercontent.com/62322069/88705831-412d0800-d13a-11ea-9751-65366aa6e193.png)
 
 - Menambahkan Data Tampilan
+
+![image](https://user-images.githubusercontent.com/62322069/88706251-cfa18980-d13a-11ea-92a3-46bd7e129657.png)
+
+- Ketik untuk mengisi data tersebut
