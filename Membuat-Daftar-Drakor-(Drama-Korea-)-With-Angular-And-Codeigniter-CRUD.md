@@ -102,3 +102,5 @@ BAGIAN MELAKUKAN CRUD
 
 - Ketik untuk mengisi data tersebut
 
+![image](https://user-images.githubusercontent.com/62322069/88707011-d977bc80-d13b-11ea-9887-e02cbdbc5886.png)
+
