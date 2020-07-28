@@ -60,7 +60,7 @@ Langkah - langkah dalam Editing Membuat Daftar menggunakan Angular dan CodeIgnit
 
 14. Koding home.compenent.ts
 
-![image](https://user-images.githubusercontent.com/62322069/88703678-358c1200-d137-11ea-8348-daf7ab345f76.png)
+![image](https://user-images.githubusercontent.com/62322069/88707387-5c007c00-d13c-11ea-9923-8f7d3d0639ed.png)
 
 BAGIAN BACK END CODEIGNITER
 
