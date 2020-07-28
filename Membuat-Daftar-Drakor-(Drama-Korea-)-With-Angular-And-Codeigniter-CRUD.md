@@ -79,3 +79,9 @@ BAGIAN BACK END CODEIGNITER
 BAGIAN INTEGRASI ANGULAR DAN CI
 
 - Koneksikan Ke Rest Api 2. Membuat service api ng g service api 3.coding service api.ts agar connect
+
+![image](https://user-images.githubusercontent.com/62322069/88705046-2e660380-d139-11ea-8161-1f3d819cbbe8.png)
+
+BAGIAN MELAKUKAN CRUD
+
+- Bagian Login Tampilan
