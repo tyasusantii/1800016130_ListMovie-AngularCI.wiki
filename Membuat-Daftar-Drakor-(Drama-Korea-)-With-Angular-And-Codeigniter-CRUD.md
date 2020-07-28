@@ -73,3 +73,9 @@ BAGIAN BACK END CODEIGNITER
 ![image](https://user-images.githubusercontent.com/62322069/88704600-83ede080-d138-11ea-96c8-9f3dcb498986.png)
 
 - coding fungsi api.php agar koneksi ke database
+
+![image](https://user-images.githubusercontent.com/62322069/88704815-d7602e80-d138-11ea-95db-e5f7c6a33a7e.png)
+
+BAGIAN INTEGRASI ANGULAR DAN CI
+
+- Koneksikan Ke Rest Api 2. Membuat service api ng g service api 3.coding service api.ts agar connect
