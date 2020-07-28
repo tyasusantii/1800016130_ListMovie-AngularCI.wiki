@@ -51,3 +51,7 @@ Langkah - langkah dalam Editing Membuat Daftar menggunakan Angular dan CodeIgnit
 ![image](https://user-images.githubusercontent.com/62322069/88703045-6b7cc680-d136-11ea-8264-7020cb679064.png)
 
 12. Koding hapus.component.ts
+
+![image](https://user-images.githubusercontent.com/62322069/88703291-b5fe4300-d136-11ea-9124-961c99cdd1a6.png)
+
+13. Koding Home ( Ini adalah inti dari coding halaman yang memuat CRUD)
