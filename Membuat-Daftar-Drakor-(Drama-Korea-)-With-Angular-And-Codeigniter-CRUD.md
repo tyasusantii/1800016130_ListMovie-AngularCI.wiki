@@ -43,3 +43,7 @@ Langkah - langkah dalam Editing Membuat Daftar menggunakan Angular dan CodeIgnit
 ![image](https://user-images.githubusercontent.com/62322069/88702731-e85b7080-d135-11ea-8100-935fbcac77f1.png)
 
 10. Kemudian, tambah.component.ts
+
+![image](https://user-images.githubusercontent.com/62322069/88702855-25276780-d136-11ea-81e2-d55193976134.png)
+
+11. Lalu, koding hapus.component.html
