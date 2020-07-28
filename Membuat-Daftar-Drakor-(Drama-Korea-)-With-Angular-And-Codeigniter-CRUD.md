@@ -8,7 +8,7 @@ Kelas Praktikum : C
 
 BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular 
 
-1.Buka Cmd SEPERTI BIASA ketik ng new daftar-film ( membuat folder angular) 
+1.Buka Cmd SEPERTI BIASA ketik ng new daftar-drakor ( membuat folder angular) 
 
 2.buat folder untuk tambah,hapus dan folder home ng g c home ng g c tambah ng g c hapus akan menciptakan folder material : ng add
 
