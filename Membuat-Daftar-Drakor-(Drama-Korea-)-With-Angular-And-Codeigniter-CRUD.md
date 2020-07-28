@@ -89,3 +89,7 @@ BAGIAN MELAKUKAN CRUD
 ![image](https://user-images.githubusercontent.com/62322069/88705281-800e8e00-d139-11ea-8239-8f06b799eb23.png)
 
 - Ketik username sesuai isi coding kalau salah tidak akan masuk
+
+![image](https://user-images.githubusercontent.com/62322069/88705490-ccf26480-d139-11ea-9e51-602b0de38d1b.png)
+
+- Maka, tampilan home seperti berikut
