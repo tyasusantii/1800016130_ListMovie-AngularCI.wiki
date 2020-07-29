@@ -100,11 +100,11 @@ BAGIAN MELAKUKAN CRUD
 
 ![image](https://user-images.githubusercontent.com/62322069/88705708-1a6ed180-d13a-11ea-95d0-94713c91e492.png)
 
-- Maka, setelah mengklik login maka akan diarahkan pada halaman home.berikut tampilan halaman home yang dimana terdapat tambahdata, edit data, dan delete data
+- Maka, setelah mengklik login maka akan diarahkan pada halaman home. Berikut tampilan halaman home yang dimana terdapat tambahdata, edit data, dan delete data
 
 ![image](https://user-images.githubusercontent.com/62322069/88778955-60b44700-d1b3-11ea-8dcc-d01424107e81.png)
 
-- Untuk menambahkan data maka klik tambahkan musik, dan akan muncul seperti berikut
+- Untuk menambahkan data maka klik tambahkan film, dan akan muncul seperti berikut
 
 ![image](https://user-images.githubusercontent.com/62322069/88779003-6d389f80-d1b3-11ea-83f7-273185b9aeb8.png)
 
