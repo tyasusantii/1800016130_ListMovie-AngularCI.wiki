@@ -100,10 +100,6 @@ BAGIAN MELAKUKAN CRUD
 
 ![image](https://user-images.githubusercontent.com/62322069/88779003-6d389f80-d1b3-11ea-83f7-273185b9aeb8.png)
 
--  Mengisi Data tsb
-
-![image](https://user-images.githubusercontent.com/62322069/88779178-aa049680-d1b3-11ea-84b8-3de0fd2330d5.png)
-
 -  Hasilnya
 
 ![image](https://user-images.githubusercontent.com/62322069/88780473-3bc0d380-d1b5-11ea-9135-b2cf2557c553.png)
@@ -111,3 +107,7 @@ BAGIAN MELAKUKAN CRUD
 ![image](https://user-images.githubusercontent.com/62322069/88779746-50e93280-d1b4-11ea-85cc-7ad2d17488dc.png)
 
 - Edit Data Film
+
+-  Mengisi Data tsb
+
+![image](https://user-images.githubusercontent.com/62322069/88779178-aa049680-d1b3-11ea-84b8-3de0fd2330d5.png)
