@@ -94,6 +94,10 @@ BAGIAN MELAKUKAN CRUD
 
 - Maka, tampilan home seperti berikut
 
-![image](https://user-images.githubusercontent.com/62322069/88778108-4a59bb80-d1b2-11ea-9872-ba9e3f48b89d.png)
+![image](https://user-images.githubusercontent.com/62322069/88778955-60b44700-d1b3-11ea-8dcc-d01424107e81.png)
 
 - Menambahkan Data Tampilan
+
+![image](https://user-images.githubusercontent.com/62322069/88779003-6d389f80-d1b3-11ea-83f7-273185b9aeb8.png)
+
+-  Mengisi Data tsb
