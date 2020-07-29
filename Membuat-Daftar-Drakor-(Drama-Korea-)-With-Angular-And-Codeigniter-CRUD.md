@@ -94,4 +94,6 @@ BAGIAN MELAKUKAN CRUD
 
 - Maka, tampilan home seperti berikut
 
+![image](https://user-images.githubusercontent.com/62322069/88778108-4a59bb80-d1b2-11ea-9872-ba9e3f48b89d.png)
 
+- Menambahkan Data Tampilan
