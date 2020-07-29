@@ -101,3 +101,7 @@ BAGIAN MELAKUKAN CRUD
 ![image](https://user-images.githubusercontent.com/62322069/88779003-6d389f80-d1b3-11ea-83f7-273185b9aeb8.png)
 
 -  Mengisi Data tsb
+
+![image](https://user-images.githubusercontent.com/62322069/88779178-aa049680-d1b3-11ea-84b8-3de0fd2330d5.png)
+
+-  Hasilnya
