@@ -90,6 +90,8 @@ BAGIAN INTEGRASI ANGULAR DAN CI
 
 - Setelah itu ketikan di cmd dalam projek tersebut ng serve lalu akan muncul http://localhost:4200/. dan salin alamat tersebut pada browser
 
+![image](https://user-images.githubusercontent.com/62322069/88789034-682e1d00-d1c0-11ea-889c-df97c9b58fc8.png)
+
 BAGIAN MELAKUKAN CRUD
 
 - Masuk pada halaman login. berikut tampilan halaman login
