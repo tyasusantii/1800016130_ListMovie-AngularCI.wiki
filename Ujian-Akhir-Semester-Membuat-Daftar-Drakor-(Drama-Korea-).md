@@ -8,9 +8,17 @@ Kelas Praktikum : C
 
 Langkah - langkah dalam Editing Membuat Daftar menggunakan Angular dan CodeIgniter CRUD :
 
-BAGIAN FRONT DAN ANGULAR KITA AKAN MEMBUAT daftar-drakor dengan Angular 
+- Pertama membuat aplikasi angular dengan mengetikkan ng daftar_drakor di cmd.
 
-1. Pertama,buka XAMPP lalu nayalakan Apache dan Mysql
+- Setelah selesai pembuatan aplikasi jalankan perintah untuk masuk ke project aplikasi dengan mengetikkan cd ng daftar_drakor
+
+- Kemudian untuk memastikan bahwa aplikasi Angular sudah berhasil dibuat, jalankan dengan mengetikkan ng s –open.
+
+- Selanjutnya membuat material design dengan mengetikkan perintah di cmd ng add @angular/material.
+
+- lalu masuk sublime untuk memulai mengcoding
+
+1. Buka XAMPP lalu nayalakan Apache dan Mysql
 
 ![image](https://user-images.githubusercontent.com/62322069/88698874-d0352280-d130-11ea-948d-9e184889e7bc.png)
 
