@@ -6,9 +6,9 @@ Kelas : Tekweb Lanjut C
 
 Kelas Praktikum : C
 
-Langkah - langkah dalam Editing Membuat Daftar menggunakan Angular dan CodeIgniter CRUD
+Langkah - langkah dalam Editing Membuat Daftar menggunakan Angular dan CodeIgniter CRUD :
 
-BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular 
+BAGIAN FRONT DAN ANGULAR KITA AKAN MEMBUAT daftar-drakor dengan Angular 
 
 1. Pertama,buka XAMPP lalu nayalakan Apache dan Mysql
 
@@ -24,7 +24,7 @@ BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular
 
 ![image](https://user-images.githubusercontent.com/62322069/88701290-03c57c00-d134-11ea-9ee7-a5697cab1e12.png)
 
-5. Lalu, koding pada login sekaligus pengaturan untuk routing dan CSS dan hanya bisa login sesuai nama yang ada di coding
+5. Lalu, coding pada login sekaligus pengaturan untuk routing dan CSS dan hanya bisa login sesuai nama yang ada di coding
 
 ![image](https://user-images.githubusercontent.com/62322069/88701637-79314c80-d134-11ea-88c2-b9d341d3b9e5.png)
 
@@ -40,7 +40,7 @@ BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular
 
 ![image](https://user-images.githubusercontent.com/62322069/88702420-7be07180-d135-11ea-93bf-ac40f01f57d9.png)
 
-9. Selanjutnya, koding tambah.component.html
+9. Setelah itu, coding tambah.component.html
 
 ![image](https://user-images.githubusercontent.com/62322069/88702731-e85b7080-d135-11ea-8100-935fbcac77f1.png)
 
@@ -48,27 +48,27 @@ BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular
 
 ![image](https://user-images.githubusercontent.com/62322069/88702855-25276780-d136-11ea-81e2-d55193976134.png)
 
-11. Lalu, koding hapus.component.html
+11. Lalu, coding hapus.component.html
 
 ![image](https://user-images.githubusercontent.com/62322069/88703045-6b7cc680-d136-11ea-8264-7020cb679064.png)
 
-12. Koding hapus.component.ts
+12. coding hapus.component.ts
 
 ![image](https://user-images.githubusercontent.com/62322069/88703291-b5fe4300-d136-11ea-9124-961c99cdd1a6.png)
 
-13. Koding Home ( Ini adalah inti dari coding halaman yang memuat CRUD)
+13. coding Home ( Ini adalah inti dari coding halaman yang memuat CRUD)
 
 ![image](https://user-images.githubusercontent.com/62322069/88703511-fc53a200-d136-11ea-8c9d-92b58872c102.png)
 
-14. Koding home.compenent.ts
+14. coding home.compenent.ts
 
 ![image](https://user-images.githubusercontent.com/62322069/88707387-5c007c00-d13c-11ea-9923-8f7d3d0639ed.png)
 
 BAGIAN BACK END CODEIGNITER
 
-- Download CodeIgniter pindahke ke htdocs ubah menjadi rest-api 2 Buat Database localhost/phpmyadmin Tampilan Database
+- Download CodeIgniter pindahkan ke htdocs ubah menjadi rest-api Buat Database di localhost/phpmyadmin, maka tampilan database nya seperti berikut
 
-![image](https://user-images.githubusercontent.com/62322069/88703985-a4696b00-d137-11ea-9857-dff5831a1a27.png)
+![image](https://user-images.githubusercontent.com/62322069/88782163-73c91600-d1b7-11ea-8022-9af82a24af12.png)
 
 - Buka File database.php sesuaikan dengan nama database
 
@@ -80,7 +80,7 @@ BAGIAN BACK END CODEIGNITER
 
 BAGIAN INTEGRASI ANGULAR DAN CI
 
-- Koneksikan Ke Rest Api 2. Membuat service api ng g service api 3.coding service api.ts agar connect
+- Koneksikan ke Rest Api untuk membuat service api ng g service api dan coding service api.ts agar connect
 
 ![image](https://user-images.githubusercontent.com/62322069/88705046-2e660380-d139-11ea-8161-1f3d819cbbe8.png)
 
@@ -102,11 +102,11 @@ BAGIAN MELAKUKAN CRUD
 
 ![image](https://user-images.githubusercontent.com/62322069/88779003-6d389f80-d1b3-11ea-83f7-273185b9aeb8.png)
 
--  Hasilnya
+-  Dan, hasil nya seperti berikut
 
 ![image](https://user-images.githubusercontent.com/62322069/88780473-3bc0d380-d1b5-11ea-9135-b2cf2557c553.png)
 
--  Mengisi Data tsb
+-  Mengisi data kembali
 
 ![image](https://user-images.githubusercontent.com/62322069/88779178-aa049680-d1b3-11ea-84b8-3de0fd2330d5.png)
 
@@ -114,10 +114,10 @@ BAGIAN MELAKUKAN CRUD
 
 ![image](https://user-images.githubusercontent.com/62322069/88779746-50e93280-d1b4-11ea-85cc-7ad2d17488dc.png)
 
-- Menghapus Data Film
+- Menghapus data drakor
 
 ![image](https://user-images.githubusercontent.com/62322069/88781224-521b5f00-d1b6-11ea-89a2-cc08274194ef.png)
 
-- Hasilnya
+- Terakhir, hasilnya seperti berikut
 
 ![image](https://user-images.githubusercontent.com/62322069/88781271-60697b00-d1b6-11ea-993b-eaa32c3f4794.png)
