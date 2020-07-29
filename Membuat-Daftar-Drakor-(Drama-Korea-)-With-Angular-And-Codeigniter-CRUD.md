@@ -108,6 +108,7 @@ BAGIAN MELAKUKAN CRUD
 
 ![image](https://user-images.githubusercontent.com/62322069/88779178-aa049680-d1b3-11ea-84b8-3de0fd2330d5.png)
 
-- Edit Data Film
+- Hasilnya, seperti berikut
+
 ![image](https://user-images.githubusercontent.com/62322069/88779746-50e93280-d1b4-11ea-85cc-7ad2d17488dc.png)
 
