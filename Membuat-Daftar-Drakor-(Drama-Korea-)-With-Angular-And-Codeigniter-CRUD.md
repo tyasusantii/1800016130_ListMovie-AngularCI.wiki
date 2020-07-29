@@ -8,6 +8,8 @@ Kelas Praktikum : C
 
 Langkah - langkah dalam Editing Membuat Daftar menggunakan Angular dan CodeIgniter CRUD
 
+BAGIAN FRONT END ANGULAR KITA AKAN MEMBUAT daftar-film dengan Angular 
+
 1. Pertama,buka XAMPP lalu nayalakan Apache dan Mysql
 
 ![image](https://user-images.githubusercontent.com/62322069/88698874-d0352280-d130-11ea-948d-9e184889e7bc.png)
@@ -112,3 +114,10 @@ BAGIAN MELAKUKAN CRUD
 
 ![image](https://user-images.githubusercontent.com/62322069/88779746-50e93280-d1b4-11ea-85cc-7ad2d17488dc.png)
 
+- Menghapus Data Film
+
+![image](https://user-images.githubusercontent.com/62322069/88781224-521b5f00-d1b6-11ea-89a2-cc08274194ef.png)
+
+- Hasilnya
+
+![image](https://user-images.githubusercontent.com/62322069/88781271-60697b00-d1b6-11ea-993b-eaa32c3f4794.png)
